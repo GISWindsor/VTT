@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "id": "observatory-demo",
+  "name": "Observatory Demo",
+  "source": "Original Lantern Table sample content",
+  "entries": [
+    {
+      "name": "Vault Sentinel",
+      "type": "creature",
+      "level": 1,
+      "text": "A bronze guardian that patrols the flooded observatory."
+    },
+    {
+      "name": "Brass Surveyor’s Compass",
+      "type": "item",
+      "level": 0,
+      "text": "A compass etched with the observatory’s old survey marks."
+    },
+    {
+      "name": "Floodgate Tripwire",
+      "type": "hazard",
+      "level": 1,
+      "text": "A taut wire beside the stairs releases water into the lower chamber."
+    }
+  ]
+}
