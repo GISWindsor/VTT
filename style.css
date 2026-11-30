@@ -25,3 +25,12 @@ form label{display:grid;gap:4px;font-size:.875rem;color:var(--muted)}input,selec
 #log{list-style:none;padding:0;margin:12px 0 0;max-height:190px;overflow:auto}#log li{border-top:1px solid var(--border);padding:8px 0;font-size:.875rem;overflow-wrap:anywhere}
 dialog{color:var(--text);width:min(430px,94vw);padding:20px}dialog::backdrop{background:#0009}dialog form{display:grid;gap:12px}.actor-stats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 @media(max-width:800px){main{grid-template-columns:1fr}}
+
+#compendium{width:min(650px,94vw);max-height:85vh;overflow:auto}
+.compendium-filters{display:grid;grid-template-columns:2fr 1fr;gap:12px}
+.compendium-filters label{font-size:.875rem;color:var(--muted)}
+#pack-results{list-style:none;padding:0}
+#pack-results li{border-top:1px solid var(--border);padding:8px 0}
+#pack-results summary{cursor:pointer}
+#pack-results small{margin-top:6px}
+#pack-results p{white-space:pre-wrap;overflow-wrap:anywhere}

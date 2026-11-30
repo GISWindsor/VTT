@@ -22,4 +22,27 @@ Open [http://localhost:8000](http://localhost:8000) in your browser. The sample 
 - Import a PNG, JPEG, or WebP map under 2 MB. Use a 14-by-10 map to match the fixed grid.
 - The scene, tokens, encounter, and roll history are saved in local browser storage.
 
-This prototype supports one browser at a time. Tokens are placed manually and the ruler reports straight grid distance. Shared sessions, GM/player permissions, wall-aware movement, fog of war, full sheets, and a compendium remain future work.
+This prototype supports one browser at a time. Tokens are placed manually and the ruler reports straight grid distance. Shared sessions, GM/player permissions, wall-aware movement, fog of war, full sheets, and bundled sourcebooks remain future work.
+
+## Import game materials
+
+Open **Compendium** and choose **Import JSON pack**. Packs are searchable by name, description, and source and can be filtered by category. Importing an existing pack ID replaces that pack in this browser. The compendium accepts Lantern Table packs in this format:
+
+```json
+{
+  "version": 1,
+  "id": "observatory",
+  "name": "Observatory reference",
+  "source": "Original campaign notes",
+  "entries": [
+    {
+      "name": "Vault Sentinel",
+      "type": "creature",
+      "level": 1,
+      "text": "An animated bronze guardian that watches the observatory doors."
+    }
+  ]
+}
+```
+
+Supported types are `ancestry`, `heritage`, `background`, `class`, `feat`, `spell`, `item`, `creature`, `hazard`, `action`, `condition`, and `rule`. Level is optional. This version reads packs as reference entries. Structured stat blocks, drag-to-sheet/scene, and built-in sourcebooks are pending.

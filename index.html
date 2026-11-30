@@ -10,7 +10,7 @@
 <body>
 <header>
   <div class="brand"><span aria-hidden="true">✧</span><div><strong>Lantern Table</strong><small>Pathfinder 2e Remaster</small></div></div>
-  <label class="upload button">Import map<input id="map-file" type="file" accept="image/png,image/jpeg,image/webp"></label>
+  <div class="buttons"><button id="open-compendium">Compendium</button><label class="upload button">Import map<input id="map-file" type="file" accept="image/png,image/jpeg,image/webp"></label></div>
 </header>
 <main>
   <section class="table" aria-labelledby="scene-name">
@@ -54,5 +54,17 @@
   <div class="buttons"><button type="button" id="cancel">Cancel</button><button type="button" id="delete">Remove</button><button class="primary">Save token</button></div>
 </form>
 </dialog>
+<dialog id="compendium">
+  <div class="section-title"><h2>Compendium</h2><button id="close-compendium">Close</button></div>
+  <div class="buttons"><label class="upload button">Import JSON pack<input id="pack-file" type="file" accept=".json,application/json"></label></div>
+  <p id="pack-status" role="status"></p>
+  <div class="compendium-filters">
+    <label>Search<input id="pack-search" type="search"></label>
+    <label>Category<select id="pack-type"><option value="">All categories</option></select></label>
+  </div>
+  <p id="pack-count" aria-live="polite"></p>
+  <ul id="pack-results"></ul>
+</dialog>
+<script type="module" src="compendium.mjs"></script>
 </body>
 </html>
