@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Table · Campaign</title>
+<link rel="stylesheet" href="/campaign.css">
+<script type="module" src="/campaign.mjs"></script>
+<header><h1>Lantern Table</h1><div id="account"></div></header>
+<main>
+  <form id="login">
+    <h2>Join campaign</h2>
+    <label>Access code<input name="access" type="password" required autocomplete="current-password"></label>
+    <button>Join table</button>
+  </form>
+  <p id="status" role="status"></p>
+  <div id="workspace" hidden>
+    <section id="table">
+      <h2 id="scene-name">No active scene</h2>
+      <div id="map"></div>
+      <p id="pin-note"></p>
+    </section>
+    <aside><div id="controls"></div><div id="records"></div></aside>
+  </div>
+</main>
+<dialog id="editor"><form id="edit-form"></form></dialog>
+</html>
