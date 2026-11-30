@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Table · Pathfinder 2e Remaster VTT</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header>
+  <div class="brand"><span aria-hidden="true">✧</span><div><strong>Lantern Table</strong><small>Pathfinder 2e Remaster</small></div></div>
+  <label class="upload button">Import map<input id="map-file" type="file" accept="image/png,image/jpeg,image/webp"></label>
+</header>
+<main>
+  <section class="table" aria-labelledby="scene-name">
+    <div class="scene-bar"><div><small>TABLETOP</small><h1 id="scene-name">The Sunken Observatory</h1></div>
+      <div class="buttons"><button id="add">Add token</button><button id="measure" aria-pressed="false">Measure</button></div>
+    </div>
+    <div class="stage"><div id="board" aria-label="Encounter map"></div></div>
+    <footer id="map-status" aria-live="polite">Select a token, then click an empty square to move it.</footer>
+  </section>
+  <aside aria-label="Session tools">
+    <section class="panel">
+      <div class="section-title"><h2>Encounter</h2><small id="round"></small></div>
+      <div id="initiative"></div>
+      <div class="buttons"><button id="start">Roll initiative</button><button id="next" class="primary">Next turn</button></div>
+      <div id="actions" hidden><p id="remaining"></p><div class="buttons"><button id="spend">Spend action</button><button id="undo">Undo spend</button></div></div>
+    </section>
+    <section class="panel">
+      <div class="section-title"><h2>Checks &amp; dice</h2></div>
+      <form id="check">
+        <label>Modifier<input name="modifier" type="number" min="-99" max="99" value="0" required></label>
+        <label>DC<input name="dc" type="number" min="0" max="99" placeholder="Optional"></label>
+        <button class="primary">Roll d20</button>
+      </form>
+      <div class="buttons dice" id="dice" aria-label="Quick dice"></div>
+      <ol id="log" aria-live="polite" aria-label="Roll history"></ol>
+    </section>
+  </aside>
+</main>
+<dialog id="actor">
+<form id="actor-form">
+  <h2 id="actor-title">Token</h2>
+  <label>Name<input name="name" maxlength="40" required></label>
+  <label>Side<select name="side"><option value="party">Party</option><option value="enemy">Adversary</option></select></label>
+  <div class="actor-stats">
+    <label>HP<input name="hp" type="number" min="0" max="9999" required></label>
+    <label>Max HP<input name="max" type="number" min="1" max="9999" required></label>
+    <label>AC<input name="ac" type="number" min="0" max="99" required></label>
+    <label>Initiative modifier<input name="modifier" type="number" min="-99" max="99" required></label>
+    <label>Initiative total<input name="initiative" type="number" min="-99" max="199" placeholder="Roll for me"></label>
+  </div>
+  <div class="buttons"><button type="button" id="cancel">Cancel</button><button type="button" id="delete">Remove</button><button class="primary">Save token</button></div>
+</form>
+</dialog>
+</body>
+</html>
