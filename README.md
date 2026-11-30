@@ -23,3 +23,10 @@ Open [http://localhost:8000](http://localhost:8000) in your browser. The sample 
 - The scene, tokens, encounter, and roll history are saved in local browser storage.
 
 This prototype supports one browser at a time. Tokens are placed manually and the ruler reports straight grid distance. Shared sessions, GM/player permissions, wall-aware movement, fog of war, full sheets, and a compendium remain future work.
+
+## Live playtests
+
+- [Stable tabletop](https://giswindsor.github.io/VTT/)
+- [PF2e compendium playtest](https://giswindsor.github.io/VTT/preview/pf2e-compendium/) · [feature branch](https://github.com/GISWindsor/VTT/tree/feature/pf2e-compendium)
+
+Playtest URLs serve snapshots of feature branches and use separate browser saves. Refresh the snapshot when the branch changes to publish a new playtest build.
